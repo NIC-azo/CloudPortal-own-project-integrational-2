@@ -1,0 +1,15 @@
+FROM node:24-bookworm
+
+WORKDIR /app
+
+RUN npm install -g pnpm@9
+
+COPY package.json pnpm-lock.yaml* ./
+
+RUN pnpm install
+
+COPY . .
+
+EXPOSE 3000
+
+CMD ["sh", "-c", "pnpm prisma generate && pnpm dev"]
