@@ -206,6 +206,7 @@ Antes de desarrollar las interfaces, debes investigar cómo se realizará la com
 Debes identificar:
 
 1. Qué significa que una aplicación cliente consuma una API REST.
+
 2. Qué función cumple HTTP en las solicitudes.
 3. Cómo se utiliza JSON para intercambiar información.
 4. Qué significa una URL base.
