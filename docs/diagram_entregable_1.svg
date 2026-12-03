@@ -1,0 +1,117 @@
+<svg class="dark " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1888.89 867.31" width="1888.89" height="867.31" id="m6a2e96__root" data-diagram-type="flowchart">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .m-node .m-shape{fill:var(--m-node-fill);stroke:var(--m-node-stroke);stroke-width:1.5px}.mercat .m-edge .m-path{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .m-edge-label .m-pill-bg,.mercat .m-edge-label .m-shape{fill:var(--m-pill-bg);stroke:var(--m-pill-border);stroke-width:1px}.mercat .m-edge-label .m-label{fill:var(--m-text-sec)}.mercat .m-group .m-shape{fill:var(--m-group-fill);stroke:var(--m-group-stroke);stroke-width:1px}.mercat .m-group .m-frame{fill:none;stroke:var(--m-group-stroke);stroke-width:1px}.mercat .m-group .m-header{fill:var(--m-group-hdr)}.mercat .m-group .m-label{fill:var(--m-group-text)}.mercat .t-label{font-size:13px;font-weight:500}.mercat .t-group{font-size:12px;font-weight:600}.mercat .t-edge{font-size:11px;font-weight:400}</style>
+  <style data-mercat-style="theme-light">#m6a2e96__root{--m-text:#1f1f1f;--m-text-sec:#797979;--m-line:#545454;--m-node-fill:#f8f9fa;--m-node-stroke:#747775;--m-group-fill:#f8f9fa;--m-group-stroke:#747775;--m-group-hdr:#f4f4f4;--m-group-text:#1f1f1f;--m-pill-bg:#fbfbfb;--m-pill-border:#d7d7d7}</style>
+  <style data-mercat-style="theme-dark">#m6a2e96__root.dark{--m-text:#e3e3e3;--m-text-sec:#959595;--m-line:#bfbfbf;--m-node-fill:#2d2e30;--m-node-stroke:#8e918f;--m-group-fill:#2d2e30;--m-group-stroke:#8e918f;--m-group-hdr:#292929;--m-group-text:#e3e3e3;--m-pill-bg:#232323;--m-pill-border:#424242}</style>
+  <style data-mercat-style="type">#m6a2e96__root .m-node .flowchart-divider,#m6a2e96__root .m-group .flowchart-divider{fill:none;stroke:var(--m-node-stroke);stroke-width:1px}#m6a2e96__root .m-group&gt;.m-shape{stroke:none}#m6a2e96__root .m-group&gt;.m-header{fill:var(--m-group-hdr);stroke:none}#m6a2e96__root .m-label.flowchart-subgraph-title{fill:var(--m-text-sec);font-size:12px;font-weight:600}</style>
+  <g class="mercat mercat-flowchart" transform="translate(-7.59, -28.75)">
+    <defs>
+      <marker id="m6a2e96__mk-arrow" refX="9.45" refY="3.4" markerWidth="10.8" markerHeight="6.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+        <path d="M 0 0 L 10.8 3.4 L 0 6.8 Z" class="m-marker" fill="var(--m-line)" stroke="none"/>
+      </marker>
+    </defs>
+    <g class="m-node m-group" id="m6a2e96__group__Clientes" data-role="container">
+      <rect x="22.59" y="43.75" width="324.91" height="309.4" rx="6" ry="6" class="m-shape"/>
+      <path d="M 22.59 49.75 Q 22.59 43.75, 28.59 43.75 L 341.5 43.75 Q 347.5 43.75, 347.5 49.75 L 347.5 71.75 L 22.59 71.75 Z" class="m-header"/>
+      <line x1="22.59" y1="71.75" x2="347.5" y2="71.75" class="flowchart-divider"/>
+      <rect x="22.59" y="43.75" width="324.91" height="309.4" rx="6" ry="6" class="m-frame"/>
+      <text x="34.59" y="57.75" class="m-label flowchart-subgraph-title t-group" text-anchor="start">Clientes Externos (Host / Red Local)</text>
+    </g>
+    <g class="m-node m-group" id="m6a2e96__group__Host" data-role="container">
+      <rect x="84.66" y="603.04" width="612.12" height="121.8" rx="6" ry="6" class="m-shape"/>
+      <path d="M 84.66 609.04 Q 84.66 603.04, 90.66 603.04 L 690.78 603.04 Q 696.78 603.04, 696.78 609.04 L 696.78 631.04 L 84.66 631.04 Z" class="m-header"/>
+      <line x1="84.66" y1="631.04" x2="696.78" y2="631.04" class="flowchart-divider"/>
+      <rect x="84.66" y="603.04" width="612.12" height="121.8" rx="6" ry="6" class="m-frame"/>
+      <text x="96.66" y="617.04" class="m-label flowchart-subgraph-title t-group" text-anchor="start">Host Windows (Puertos Expuestos)</text>
+    </g>
+    <g class="m-node m-group" id="m6a2e96__group__Docker" data-role="container">
+      <rect x="834.9" y="145.11" width="1046.58" height="171.6" rx="6" ry="6" class="m-shape"/>
+      <path d="M 834.9 151.11 Q 834.9 145.11, 840.9 145.11 L 1875.48 145.11 Q 1881.48 145.11, 1881.48 151.11 L 1881.48 173.11 L 834.9 173.11 Z" class="m-header"/>
+      <line x1="834.9" y1="173.11" x2="1881.48" y2="173.11" class="flowchart-divider"/>
+      <rect x="834.9" y="145.11" width="1046.58" height="171.6" rx="6" ry="6" class="m-frame"/>
+      <text x="846.9" y="159.11" class="m-label flowchart-subgraph-title t-group" text-anchor="start">Red Interna Docker (cloudinventory_default)</text>
+    </g>
+    <g class="m-node m-edge" id="m6a2e96__edge__Web__P3000__0" data-role="connector">
+      <path d="M 292.51 118.65 L 415.58 118.65 Q 421.58 118.65, 421.58 124.65 L 421.58 662.53 Q 421.58 668.53, 427.58 668.53 L 493.73 668.53" class="m-path" marker-end="url(#m6a2e96__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m6a2e96__edge__Movil__P3000__0" data-role="connector">
+      <path d="M 300.08 212.45 L 399.58 212.45 Q 405.58 212.45, 405.58 218.45 L 405.58 671.94 Q 405.58 677.94, 411.58 677.94 L 493.73 677.94" class="m-path" marker-end="url(#m6a2e96__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m6a2e96__edge__Emu__P3000__0" data-role="connector">
+      <path d="M 264.4 306.25 L 383.58 306.25 Q 389.58 306.25, 389.58 312.25 L 389.58 681.36 Q 389.58 687.36, 395.58 687.36 L 493.73 687.36" class="m-path" marker-end="url(#m6a2e96__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m6a2e96__edge__P3000__Backend__0" data-role="connector">
+      <path d="M 678.13 677.94 L 706.78 677.94 Q 712.78 677.94, 712.78 671.94 L 712.78 250.91 Q 712.78 244.91, 718.78 244.91 L 853.55 244.91" class="m-path" marker-start="url(#m6a2e96__mk-arrow)" marker-end="url(#m6a2e96__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m6a2e96__edge__P5432__DB__0" data-role="connector">
+      <path d="M 266.77 677.94 L 413.01 677.94 Q 419.01 677.94, 419.01 683.94 L 419.01 875.06 Q 419.01 881.06, 425.01 881.06 L 1425.5 881.06 Q 1431.5 881.06, 1431.5 875.06 L 1431.5 298.06" class="m-path" marker-start="url(#m6a2e96__mk-arrow)" marker-end="url(#m6a2e96__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m6a2e96__edge__Backend__DB__0" data-role="connector">
+      <path d="M 1044.24 244.91 L 1351.51 244.91" class="m-path" marker-start="url(#m6a2e96__mk-arrow)" marker-end="url(#m6a2e96__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m6a2e96__edge__DB__Vol__0" data-role="connector">
+      <path d="M 1511.49 244.91 L 1740.32 244.91" class="m-path" marker-start="url(#m6a2e96__mk-arrow)" marker-end="url(#m6a2e96__mk-arrow)"/>
+    </g>
+    <g class="m-node m-node--rect" id="m6a2e96__node__Web" data-role="vertex">
+      <rect x="77.57" y="91.75" width="214.94" height="53.8" class="m-shape"/>
+      <text x="185.04" y="118.65" class="m-label t-label" text-anchor="middle"><tspan x="185.04" dy="-8.45px">🌐 Navegador Web (Windows)</tspan><tspan x="185.04" dy="16.9px">frontend_api_url</tspan></text>
+    </g>
+    <g class="m-node m-node--rect" id="m6a2e96__node__Movil" data-role="vertex">
+      <rect x="70" y="185.55" width="230.08" height="53.8" class="m-shape"/>
+      <text x="185.04" y="212.45" class="m-label t-label" text-anchor="middle"><tspan x="185.04" dy="-8.45px">📲 App Móvil (Dispositivo Físico)</tspan><tspan x="185.04" dy="16.9px">url_mobile</tspan></text>
+    </g>
+    <g class="m-node m-node--rect" id="m6a2e96__node__Emu" data-role="vertex">
+      <rect x="105.68" y="279.35" width="158.71" height="53.8" class="m-shape"/>
+      <text x="185.04" y="306.25" class="m-label t-label" text-anchor="middle"><tspan x="185.04" dy="-8.45px">📱 Emulador Android</tspan><tspan x="185.04" dy="16.9px">(Entorno Virtual)</tspan></text>
+    </g>
+    <g class="m-node m-node--stadium" id="m6a2e96__node__P5432" data-role="vertex">
+      <rect x="104.66" y="651.04" width="160.76" height="53.8" rx="26.9" ry="26.9" class="m-shape"/>
+      <text x="185.04" y="677.94" class="m-label t-label" text-anchor="middle"><tspan x="185.04" dy="-8.45px">Puerto Host: 5432</tspan><tspan x="185.04" dy="16.9px">(${DB_PORT})</tspan></text>
+    </g>
+    <g class="m-node m-node--stadium" id="m6a2e96__node__P3000" data-role="vertex">
+      <rect x="495.08" y="651.04" width="181.7" height="53.8" rx="26.9" ry="26.9" class="m-shape"/>
+      <text x="585.93" y="677.94" class="m-label t-label" text-anchor="middle"><tspan x="585.93" dy="-8.45px">Puerto Host: 3000</tspan><tspan x="585.93" dy="16.9px">(${BACKEND_PORT})</tspan></text>
+    </g>
+    <g class="m-node m-node--rect" id="m6a2e96__node__Backend" data-role="vertex">
+      <rect x="854.9" y="209.56" width="187.99" height="70.7" class="m-shape"/>
+      <text x="948.9" y="244.91" class="m-label t-label" text-anchor="middle"><tspan x="948.9" dy="-16.9px">⚙️ Contenedor: backend</tspan><tspan x="948.9" dy="16.9px">Node / pnpm dev</tspan><tspan x="948.9" dy="16.9px">Puerto Interno: 3000</tspan></text>
+    </g>
+    <g class="m-node m-node--cylinder" id="m6a2e96__node__DB" data-role="vertex">
+      <path d="M 1352.86 208.11 L 1352.86 281.71 A 78.64 15 0 0 0 1510.14 281.71 L 1510.14 208.11 Z" class="m-shape"/>
+      <ellipse cx="1431.5" cy="208.11" rx="78.64" ry="15" class="m-shape"/>
+      <text x="1431.5" y="259.91" class="m-label t-label" text-anchor="middle"><tspan x="1431.5" dy="-25.35px">🗄️ Contenedor: db</tspan><tspan x="1431.5" dy="16.9px">postgres:17-alpine</tspan><tspan x="1431.5" dy="16.9px">BD: cloud_inventory</tspan><tspan x="1431.5" dy="16.9px">Puerto Interno: 5432</tspan></text>
+    </g>
+    <g class="m-node m-node--cylinder" id="m6a2e96__node__Vol" data-role="vertex">
+      <path d="M 1741.67 220.48 L 1741.67 269.34 A 59.9 10.47 0 0 0 1861.48 269.34 L 1861.48 220.48 Z" class="m-shape"/>
+      <ellipse cx="1801.58" cy="220.48" rx="59.9" ry="10.47" class="m-shape"/>
+      <text x="1801.58" y="255.38" class="m-label t-label" text-anchor="middle"><tspan x="1801.58" dy="-8.45px">💾 Volumen</tspan><tspan x="1801.58" dy="16.9px">postgres_data</tspan></text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="350.62" y="171.85" width="141.92" height="36.6" rx="2" ry="2" class="m-pill-bg"/>
+      <text x="421.58" y="190.15" class="m-label t-edge" text-anchor="middle"><tspan x="421.58" dy="-7.15px">HTTP</tspan><tspan x="421.58" dy="14.3px">http://localhost:3000/api</tspan></text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="351.08" y="265.65" width="145" height="36.6" rx="2" ry="2" class="m-pill-bg"/>
+      <text x="423.58" y="283.95" class="m-label t-edge" text-anchor="middle"><tspan x="423.58" dy="-7.15px">HTTP (Wi-Fi LAN)</tspan><tspan x="423.58" dy="14.3px">http://ip_del_pc:3000/api</tspan></text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="264.25" y="478.51" width="137.33" height="36.6" rx="2" ry="2" class="m-pill-bg"/>
+      <text x="332.92" y="496.81" class="m-label t-edge" text-anchor="middle"><tspan x="332.92" dy="-7.15px">HTTP (Alias Host)</tspan><tspan x="332.92" dy="14.3px">http://10.0.2.2:3000/api</tspan></text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="658.72" y="450.28" width="108.12" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="712.78" y="461.43" class="m-label t-edge" text-anchor="middle">Mapeo 3000:3000</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="1379.83" y="577.74" width="103.34" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="1431.5" y="588.89" class="m-label t-edge" text-anchor="middle">Mapeo 5432:5432</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="1057.89" y="226.61" width="279.97" height="36.6" rx="2" ry="2" class="m-pill-bg"/>
+      <text x="1197.88" y="244.91" class="m-label t-edge" text-anchor="middle"><tspan x="1197.88" dy="-7.15px">TCP / Prisma ORM</tspan><tspan x="1197.88" dy="14.3px">postgresql://postgres:***@db:5432/cloud_inventory</tspan></text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="1525.14" y="233.76" width="201.53" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="1625.91" y="244.91" class="m-label t-edge" text-anchor="middle">Persistencia /var/lib/postgresql/data</text>
+    </g>
+  </g>
+</svg>

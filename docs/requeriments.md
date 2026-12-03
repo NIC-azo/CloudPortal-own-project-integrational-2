@@ -206,13 +206,30 @@ Antes de desarrollar las interfaces, debes investigar cómo se realizará la com
 Debes identificar:
 
 1. Qué significa que una aplicación cliente consuma una API REST.
-
 2. Qué función cumple HTTP en las solicitudes.
+http son el protocolo que el servidor interpreta para realizar una accion 
 3. Cómo se utiliza JSON para intercambiar información.
+JavaScript Object Notation se usa tanto en la peticion como en la respuesta del servidor, en la peticion cuando por ejemplo se solicita una peticion POST (para registrar algo o un login) se envia el metodo junto con el body (que es donde va los datos con formato JSON, por ejemplo {id":1,"name":"Product1","price":100}) y en la respuesta se envia el codigo de respuesta (puede ser tanto un numero code 200 que indique que la respuesta fue exitosa o de 400 a + que indica que algo salio mal tanto en la solicitud como/o en la respuesta ... ejemplo: {"status": 400, "message": "solicitud exitosa"})
 4. Qué significa una URL base.
+Uniform resource locator (localizador de recursos uniforme) es un elemento usado por todo el internet para encontrar un recurso especifico (pagina web, una imagen, un repositorio de codigo). uniform sigue un estandar en todo el mundo para que cualquier recurso pueda entenderlo (http://dominio.com), resource es el objetivo final que se quiere conseguir (.com para pagina web, .html para un archivo, .git para un repositorio, .jpg para una imagen, etc) y Locator es la url en si porque presenta las instrucciones para llegar al recurso.
 5. Qué diferencia existe entre `localhost`, una IP LAN y un hostname de Docker.
+localhost indica "este pc/este host" osea que las apps se conectaran en la red de "esta pc/host"; una ip lan es un identificador de red que se le asigna a un dispositivo por medio de DHCP y permite que ese dispositivo acceda a internet o intercambie informacion con otro que esta en la misma red que el dispositivo y por ultimo el hostname de Docker es un identificador de red que permite que acceda a internet o intercambie informacion con otro host con nombre por medio de (cada uno "localhost, ip lan y hostname de Docker" tienen un protocolo tcp para intercambiar informacion).
 6. Qué es CORS y por qué interviene cuando el navegador consume una API de otro origen.
+Cross-Origin-Resource-Sharing es un mecanismo de seguridad que interviene en la identificacion del origen que solicita informacion y es implementado por el navegador, en otras palabras interviene en la transferencia de informacion identificando que el dominio (origen de la peticion) haya sido "autorizado" por el servidor para aceptar solicitudes, si no las rechaza.
 7. Por qué una aplicación móvil y un navegador pueden tener diferentes restricciones de comunicación.
+
+navegador: 
+    - descarga codigo javascript de terceros y los ejecuta cuando se ingresa a la web
+    - para que no se ejecute codigo malicioso cuando se realize ese proceso, el navegador restringe usando un "sandbox".
+    - en navegador existe el CORS (Cross Origin Resource Sharing) sirve para que el servidor "confie" en el cliente (origen) si no bloquea las peticiones de aquel origen que no confia.
+    - el navegador envia automaticamente cookies guardadas de un dominio cada vez que el cliente hace una peticion a tal sitio. es comodo pero abre la puerta a ataques como CSRF obligando a poner reglas estrictas sobre que sitios pueden comunicarse entre si.
+
+movil:
+    - ya que la aplicacion a sido pasada por google play store (donde se revisa el codigo para encontrar errores o problemas de seguridad) se asume que la app tiene permiso explicito para hablar con su propio servidor (backend que este viviendo en el propio app o aplicacion en local) o con servicios externos sin poner en riesgo otras aplicaciones del cliente movil origin (similar con navegador).
+    - en movil no existe CORS al no haber un dominio de origen, por lo que como se explico sobre la seguridad en movil, esta puede realizar peticiones HTTP directas al servidor y el sistema operativo no las bloquea.
+    - en movil no depende de cookies automaticas del sistema, normalmente guarda un token (como jwt) en el almacenamiento seguro del telefono y lo envia manualmente en la cabecera (Authorization: Bearer ---) de cada peticion.
+    - aunque no hay CORS en movil (tanto ANDROID como IOS) bloquean por defecto peticiones sin encriptar (http://) para evitar que roben datos en redes wi-fi publicas.
+    - las apps moviles pueden implementar ssl (verificar que el certificado del servidor sea exactamente el esperado) para evitar que alguien intercepte el trafico de la app usando herramientas de espionaje. 
 
 **Caso obligatorio de análisis:**
 
@@ -225,6 +242,10 @@ Considera estos tres destinos:
 | Teléfono Android físico   | `http://IP_LAN_DE_WINDOWS:3000/api` |
 
 Debes investigar por qué no se utiliza la misma dirección en los tres casos.
+
+• Navegador Windows (localhost): El navegador y el servidor corren en la misma máquina, por lo que Windows apunta hacia sí mismo y encuentra el puerto 3000.
+• Emulador Android (10.0.2.2): Al ser una máquina virtual aislada, su localhost apunta al propio emulador. Android reserva la IP especial 10.0.2.2 como puente de red para apuntar al localhost de la PC anfitriona (Windows).
+• Teléfono Android físico (IP_LAN_DE_WINDOWS): Es un dispositivo externo independiente. Para alcanzar el servidor, necesita conectarse a la misma red Wi-Fi (LAN) y usar la IP local asignada a Windows por el router (ej. 192.168.1.X).
 
 También debes comprobar que el backend esté escuchando de forma que pueda recibir conexiones externas al contenedor y que Docker publique correctamente el puerto.
 

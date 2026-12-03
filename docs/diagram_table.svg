@@ -1,0 +1,72 @@
+<svg class="dark " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 618.84 174" width="618.84" height="174" id="mfbf1f1__root" data-diagram-type="er">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .t-code{font-family:'Google Sans Mono','Roboto Mono',monospace}.mercat .m-node .m-shape{fill:var(--m-node-fill);stroke:var(--m-node-stroke);stroke-width:1.5px}.mercat .m-edge .m-path{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .m-edge-label .m-pill-bg,.mercat .m-edge-label .m-shape{fill:var(--m-pill-bg);stroke:var(--m-pill-border);stroke-width:1px}.mercat .m-edge-label .m-label{fill:var(--m-text-sec)}.mercat .t-label-strong{font-size:13px;font-weight:700}.mercat .t-edge{font-size:11px;font-weight:400}.mercat .t-code{font-size:11px;font-weight:400}</style>
+  <style data-mercat-style="theme-light">#mfbf1f1__root{--m-text:#1f1f1f;--m-text-sec:#797979;--m-line:#545454;--m-node-fill:#f8f9fa;--m-node-stroke:#747775;--m-group-hdr:#f4f4f4;--m-pill-bg:#fbfbfb;--m-pill-border:#d7d7d7}</style>
+  <style data-mercat-style="theme-dark">#mfbf1f1__root.dark{--m-text:#e3e3e3;--m-text-sec:#959595;--m-line:#bfbfbf;--m-node-fill:#2d2e30;--m-node-stroke:#8e918f;--m-group-hdr:#292929;--m-pill-bg:#232323;--m-pill-border:#424242}</style>
+  <style data-mercat-style="type">#mfbf1f1__root .m-node&gt;.m-shape{stroke-width:1px}#mfbf1f1__root .m-node .er-header{fill:var(--m-group-hdr);stroke:var(--m-node-stroke);stroke-width:1px}#mfbf1f1__root .m-node .er-divider{fill:none;stroke:var(--m-node-stroke);stroke-width:1px}#mfbf1f1__root .m-node .er-attr-type{fill:var(--m-text-sec)}</style>
+  <g class="mercat mercat-er" transform="translate(-35, -63)">
+    <defs>
+      <marker id="mfbf1f1__mk-only-one" refX="13.5" refY="4.8" markerWidth="13.5" markerHeight="9.6" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+        <path d="M 0 4.8 L 13.5 4.8 M 10.5 0.8 L 10.5 8.8 M 7 0.8 L 7 8.8" class="m-marker" fill="none" stroke="var(--m-line)" stroke-width="1.25" stroke-linecap="round"/>
+      </marker>
+    </defs>
+    <g class="m-node m-node--rect" id="mfbf1f1__node__TABLA_5fCONFIGURACION_5fRED" data-role="vertex">
+      <rect x="50" y="78" width="229.62" height="144" class="m-shape"/>
+      <rect x="50" y="78" width="229.62" height="34" class="m-shape er-header"/>
+      <line x1="50" y1="112" x2="279.62" y2="112" class="er-divider"/>
+      <text x="164.81" y="95" class="m-label t-label-strong" text-anchor="middle">TABLA_CONFIGURACION_RED</text>
+      <g class="m-node m-field" id="mfbf1f1__field__TABLA_5fCONFIGURACION_5fRED__01_5fNAVEGADOR_5fWEB" data-role="member">
+        <text x="58" y="123" class="m-label er-attr-type t-code" text-anchor="start">string</text>
+        <text x="271.62" y="123" class="m-label er-attr-name t-code" text-anchor="end">01_NAVEGADOR_WEB</text>
+      </g>
+      <g class="m-node m-field" id="mfbf1f1__field__TABLA_5fCONFIGURACION_5fRED__02_5fAPP_5fMOVIL_5fFISICA" data-role="member">
+        <text x="58" y="145" class="m-label er-attr-type t-code" text-anchor="start">string</text>
+        <text x="271.62" y="145" class="m-label er-attr-name t-code" text-anchor="end">02_APP_MOVIL_FISICA</text>
+      </g>
+      <g class="m-node m-field" id="mfbf1f1__field__TABLA_5fCONFIGURACION_5fRED__03_5fEMULADOR_5fANDROID" data-role="member">
+        <text x="58" y="167" class="m-label er-attr-type t-code" text-anchor="start">string</text>
+        <text x="271.62" y="167" class="m-label er-attr-name t-code" text-anchor="end">03_EMULADOR_ANDROID</text>
+      </g>
+      <g class="m-node m-field" id="mfbf1f1__field__TABLA_5fCONFIGURACION_5fRED__04_5fCONTENEDOR_5fBACKEND" data-role="member">
+        <text x="58" y="189" class="m-label er-attr-type t-code" text-anchor="start">string</text>
+        <text x="271.62" y="189" class="m-label er-attr-name t-code" text-anchor="end">04_CONTENEDOR_BACKEND</text>
+      </g>
+      <g class="m-node m-field" id="mfbf1f1__field__TABLA_5fCONFIGURACION_5fRED__05_5fCONTENEDOR_5fDB" data-role="member">
+        <text x="58" y="211" class="m-label er-attr-type t-code" text-anchor="start">string</text>
+        <text x="271.62" y="211" class="m-label er-attr-name t-code" text-anchor="end">05_CONTENEDOR_DB</text>
+      </g>
+    </g>
+    <g class="m-node m-node--rect" id="mfbf1f1__node__DETALLE_5fVARIABLES_5fY_5fRUTAS" data-role="vertex">
+      <rect x="399.62" y="78" width="239.22" height="144" class="m-shape"/>
+      <rect x="399.62" y="78" width="239.22" height="34" class="m-shape er-header"/>
+      <line x1="399.62" y1="112" x2="638.84" y2="112" class="er-divider"/>
+      <text x="519.23" y="95" class="m-label t-label-strong" text-anchor="middle">DETALLE_VARIABLES_Y_RUTAS</text>
+      <g class="m-node m-field" id="mfbf1f1__field__DETALLE_5fVARIABLES_5fY_5fRUTAS__frontend_5fapi_5furl" data-role="member">
+        <text x="407.62" y="123" class="m-label er-attr-type t-code" text-anchor="start">string</text>
+        <text x="630.84" y="123" class="m-label er-attr-name t-code" text-anchor="end">frontend_api_url</text>
+      </g>
+      <g class="m-node m-field" id="mfbf1f1__field__DETALLE_5fVARIABLES_5fY_5fRUTAS__url_5fmobile" data-role="member">
+        <text x="407.62" y="145" class="m-label er-attr-type t-code" text-anchor="start">string</text>
+        <text x="630.84" y="145" class="m-label er-attr-name t-code" text-anchor="end">url_mobile</text>
+      </g>
+      <g class="m-node m-field" id="mfbf1f1__field__DETALLE_5fVARIABLES_5fY_5fRUTAS__BACKEND_5fPORT" data-role="member">
+        <text x="407.62" y="167" class="m-label er-attr-type t-code" text-anchor="start">string</text>
+        <text x="630.84" y="167" class="m-label er-attr-name t-code" text-anchor="end">BACKEND_PORT</text>
+      </g>
+      <g class="m-node m-field" id="mfbf1f1__field__DETALLE_5fVARIABLES_5fY_5fRUTAS__DB_5fPORT" data-role="member">
+        <text x="407.62" y="189" class="m-label er-attr-type t-code" text-anchor="start">string</text>
+        <text x="630.84" y="189" class="m-label er-attr-name t-code" text-anchor="end">DB_PORT</text>
+      </g>
+      <g class="m-node m-field" id="mfbf1f1__field__DETALLE_5fVARIABLES_5fY_5fRUTAS__DATABASE_5fURL" data-role="member">
+        <text x="407.62" y="211" class="m-label er-attr-type t-code" text-anchor="start">string</text>
+        <text x="630.84" y="211" class="m-label er-attr-name t-code" text-anchor="end">DATABASE_URL</text>
+      </g>
+    </g>
+    <g class="m-node m-edge" id="mfbf1f1__edge__TABLA_5fCONFIGURACION_5fRED__DETALLE_5fVARIABLES_5fY_5fRUTAS__0" data-role="connector">
+      <path d="M 279.62 167 L 399.62 167" class="m-path" marker-start="url(#mfbf1f1__mk-only-one)" marker-end="url(#mfbf1f1__mk-only-one)"/>
+      <g class="m-edge-label">
+        <rect x="287.57" y="155.85" width="104.08" height="22.3" rx="2" ry="2" class="m-pill-bg"/>
+        <text x="339.62" y="167" class="m-label t-edge" text-anchor="middle">usa parámetros de</text>
+      </g>
+    </g>
+  </g>
+</svg>
