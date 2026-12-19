@@ -2,15 +2,16 @@
 
 # en celular
 
-Obtener productos activos GET http://IP_DEL_SERVIDOR_PC:3000/api/products/ params: none
+1.- Obtener productos activos GET http://IP_DEL_SERVIDOR_PC:3000/api/products/ params: none
 
-Consultar producto GET http://IP_DEL_SERVIDOR_PC:3000/api/products/:id_product params: id_product
+2.- Consultar producto GET http://IP_DEL_SERVIDOR_PC:3000/api/products/:id_product params: id_product
 
-Registrar producto POST http://IP_DEL_SERVIDOR_PC:3000/api/products/create params: none
+3.- Registrar producto POST http://IP_DEL_SERVIDOR_PC:3000/api/products/create params: none
 
-Actualizar producto PUT http://IP_DEL_SERVIDOR_PC:3000/api/products/update/:id_product params: id_product
+4.- Actualizar producto PUT http://IP_DEL_SERVIDOR_PC:3000/api/products/update/:id_product params: id_product
 
-Desactivar producto DELETE http://IP_DEL_SERVIDOR_PC:3000/api/products/delete/:id_product params: id_product
+5.- Desactivar producto DELETE http://IP_DEL_SERVIDOR_PC:3000/api/products/delete/:id_product params: id_product
+
 
 
 # en cliente pc
